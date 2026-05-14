@@ -1,84 +1,84 @@
 {
   "summary": {
-    "runAt": "2026-05-05T03:30:00.655Z",
-    "corpusVersion": 2,
-    "corpusSize": 16,
-    "tier1Cases": 12,
-    "adversarialCases": 4,
+    "runAt": "2026-05-05T04:13:48.562Z",
+    "corpusVersion": 3,
+    "corpusSize": 25,
+    "tier1Cases": 18,
+    "adversarialCases": 7,
     "winRate": 1,
     "winRatePct": "100.0%",
-    "overallCorrect": 0.75,
+    "overallCorrect": 0.72,
     "escalationRate": 1,
     "escalationRatePct": "100.0%",
-    "successCount": 12,
-    "avgLatencyMs": 0.5,
+    "successCount": 18,
+    "avgLatencyMs": 0.36,
     "p50LatencyMs": 0,
     "p99LatencyMs": 5,
     "maxLatencyMs": 5,
-    "avgWallMs": 0.5625,
-    "avgConfidence": 0.5469051748514175,
+    "avgWallMs": 0.36,
+    "avgConfidence": 0.552444064617157,
     "minConfidence": 0,
     "confidenceThreshold": 0.5,
-    "aboveThresholdCount": 12,
+    "aboveThresholdCount": 18,
     "structuralCostUsd": 0,
     "llmBaseline": {
       "model": "models/gemini-2.0-flash",
       "baseUrl": "https://generativelanguage.googleapis.com/v1beta/openai/",
-      "total": 16,
-      "passed": 15,
-      "winRate": 0.9375,
-      "avgLatencyMs": 762.125,
-      "totalTokensIn": 1972,
-      "totalTokensOut": 603,
-      "avgTokensIn": 123.25,
-      "avgTokensOut": 37.6875,
-      "totalCostUsd": 0.00043840000000000003,
-      "avgCostUsdPerEdit": 0.000027400000000000002,
+      "total": 25,
+      "passed": 21,
+      "winRate": 0.84,
+      "avgLatencyMs": 807.56,
+      "totalTokensIn": 3084,
+      "totalTokensOut": 952,
+      "avgTokensIn": 123.36,
+      "avgTokensOut": 38.08,
+      "totalCostUsd": 0.0006892000000000001,
+      "avgCostUsdPerEdit": 0.000027568,
       "pricing": {
         "input_per_1M": 0.1,
         "output_per_1M": 0.4
       }
     },
-    "speedupVsLlm": 1524.25,
-    "costDeltaUsdPerEdit": 0.000027400000000000002,
+    "speedupVsLlm": 2243.222222222222,
+    "costDeltaUsdPerEdit": 0.000027568,
     "anthropic": {
       "claude-sonnet-4-6": {
         "model": "claude-sonnet-4-6",
-        "total": 16,
-        "passed": 15,
-        "winRate": 0.9375,
-        "avgLatencyMs": 1158.0625,
-        "totalTokensIn": 1986,
-        "totalTokensOut": 650,
-        "avgTokensIn": 124.125,
-        "avgTokensOut": 40.625,
-        "totalCostUsd": 0.015708000000000003,
-        "avgCostUsdPerEdit": 0.0009817500000000002,
+        "total": 25,
+        "passed": 20,
+        "winRate": 0.8,
+        "avgLatencyMs": 1270.64,
+        "totalTokensIn": 2896,
+        "totalTokensOut": 975,
+        "avgTokensIn": 115.84,
+        "avgTokensOut": 39,
+        "totalCostUsd": 0.023313,
+        "avgCostUsdPerEdit": 0.00093252,
         "pricing": {
           "input": 3,
           "output": 15
         },
-        "speedupVsBooster": 2316.125,
-        "costSavedPerEditUsd": 0.0009817500000000002
+        "speedupVsBooster": 3529.555555555556,
+        "costSavedPerEditUsd": 0.00093252
       },
       "claude-opus-4-7": {
         "model": "claude-opus-4-7",
-        "total": 16,
-        "passed": 15,
-        "winRate": 0.9375,
-        "avgLatencyMs": 1517.9375,
-        "totalTokensIn": 2757,
-        "totalTokensOut": 739,
-        "avgTokensIn": 172.3125,
-        "avgTokensOut": 46.1875,
-        "totalCostUsd": 0.09678,
-        "avgCostUsdPerEdit": 0.00604875,
+        "total": 25,
+        "passed": 23,
+        "winRate": 0.92,
+        "avgLatencyMs": 1563.72,
+        "totalTokensIn": 4330,
+        "totalTokensOut": 1115,
+        "avgTokensIn": 173.2,
+        "avgTokensOut": 44.6,
+        "totalCostUsd": 0.148575,
+        "avgCostUsdPerEdit": 0.005943,
         "pricing": {
           "input": 15,
           "output": 75
         },
-        "speedupVsBooster": 3035.875,
-        "costSavedPerEditUsd": 0.00604875
+        "speedupVsBooster": 4343.666666666667,
+        "costSavedPerEditUsd": 0.005943
       }
     }
   },
@@ -92,7 +92,7 @@
       "escalatedCorrectly": false,
       "lowConfidence": false,
       "latencyMs": 5,
-      "wallMs": 6,
+      "wallMs": 5,
       "confidence": 0.6465277671813965,
       "strategy": "fuzzy_replace",
       "tokensIn": 6,
@@ -166,8 +166,8 @@
       "correct": true,
       "escalatedCorrectly": false,
       "lowConfidence": false,
-      "latencyMs": 0,
-      "wallMs": 0,
+      "latencyMs": 1,
+      "wallMs": 1,
       "confidence": 0.5508301258087158,
       "strategy": "fuzzy_replace",
       "tokensIn": 17,
@@ -181,8 +181,8 @@
       "correct": true,
       "escalatedCorrectly": false,
       "lowConfidence": false,
-      "latencyMs": 1,
-      "wallMs": 1,
+      "latencyMs": 0,
+      "wallMs": 0,
       "confidence": 0.8500000238418579,
       "strategy": "exact_replace",
       "tokensIn": 10,
@@ -330,6 +330,147 @@
       "tokensOut": 0,
       "actualPrefix": "function factorial(n) { return n <= 1 ? 1 : n * factorial(n - 1); }",
       "expectedPrefix": "function factorial(n) { let result = 1; for (let i = 2; i <= n; i++) { result *= i; } return result; }"
+    },
+    {
+      "id": "var-to-let-1",
+      "intent": "var-to-let",
+      "expectedTier1": true,
+      "success": true,
+      "correct": true,
+      "escalatedCorrectly": false,
+      "lowConfidence": false,
+      "latencyMs": 0,
+      "wallMs": 0,
+      "confidence": 0.9179807305335999,
+      "strategy": "exact_replace",
+      "tokensIn": 12,
+      "tokensOut": 12
+    },
+    {
+      "id": "double-quote-to-single",
+      "intent": "string-quote-style",
+      "expectedTier1": true,
+      "success": true,
+      "correct": true,
+      "escalatedCorrectly": false,
+      "lowConfidence": false,
+      "latencyMs": 0,
+      "wallMs": 0,
+      "confidence": 0.9124999642372131,
+      "strategy": "exact_replace",
+      "tokensIn": 12,
+      "tokensOut": 12
+    },
+    {
+      "id": "add-readonly-prop",
+      "intent": "add-readonly",
+      "expectedTier1": true,
+      "success": true,
+      "correct": true,
+      "escalatedCorrectly": false,
+      "lowConfidence": false,
+      "latencyMs": 0,
+      "wallMs": 0,
+      "confidence": 0.8140649795532227,
+      "strategy": "fuzzy_replace",
+      "tokensIn": 8,
+      "tokensOut": 11
+    },
+    {
+      "id": "remove-debugger",
+      "intent": "remove-debug",
+      "expectedTier1": true,
+      "success": true,
+      "correct": true,
+      "escalatedCorrectly": false,
+      "lowConfidence": false,
+      "latencyMs": 0,
+      "wallMs": 0,
+      "confidence": 0.7668138742446899,
+      "strategy": "fuzzy_replace",
+      "tokensIn": 10,
+      "tokensOut": 7
+    },
+    {
+      "id": "import-add-named",
+      "intent": "import-add",
+      "expectedTier1": true,
+      "success": true,
+      "correct": true,
+      "escalatedCorrectly": false,
+      "lowConfidence": false,
+      "latencyMs": 0,
+      "wallMs": 0,
+      "confidence": 0.8162500262260437,
+      "strategy": "fuzzy_replace",
+      "tokensIn": 9,
+      "tokensOut": 10
+    },
+    {
+      "id": "remove-trailing-semis",
+      "intent": "format-tweak",
+      "expectedTier1": true,
+      "success": true,
+      "correct": true,
+      "escalatedCorrectly": false,
+      "lowConfidence": false,
+      "latencyMs": 0,
+      "wallMs": 0,
+      "confidence": 0.8330092430114746,
+      "strategy": "fuzzy_replace",
+      "tokensIn": 7,
+      "tokensOut": 7
+    },
+    {
+      "id": "adversarial-extract-class",
+      "intent": "extract-class",
+      "expectedTier1": false,
+      "success": false,
+      "correct": false,
+      "escalatedCorrectly": true,
+      "lowConfidence": true,
+      "latencyMs": 0,
+      "wallMs": 0,
+      "confidence": 0,
+      "strategy": "failed",
+      "tokensIn": 0,
+      "tokensOut": 0,
+      "actualPrefix": "class UserService { saveUser(u: any) { db.put(u); audit.log('save', u.id); } private db = realDb; private audit = { log:",
+      "expectedPrefix": "class AuditService { log(k: string, v: any) { console.log(k, v); } } class UserService { saveUser(u: any) { db.put(u); t"
+    },
+    {
+      "id": "adversarial-callback-to-promise",
+      "intent": "callback-to-promise",
+      "expectedTier1": false,
+      "success": false,
+      "correct": false,
+      "escalatedCorrectly": true,
+      "lowConfidence": true,
+      "latencyMs": 1,
+      "wallMs": 1,
+      "confidence": 0,
+      "strategy": "failed",
+      "tokensIn": 0,
+      "tokensOut": 0,
+      "actualPrefix": "function loadConfig(cb) { fs.readFile('./c.json', (err, data) => { if (err) cb(err); else cb(null, JSON.parse(data)); })",
+      "expectedPrefix": "async function loadConfig() { try { const data = await fs.promises.readFile('./c.json'); return JSON.parse(data); } catc"
+    },
+    {
+      "id": "adversarial-deeply-nested-conditional",
+      "intent": "early-return-flatten",
+      "expectedTier1": false,
+      "success": false,
+      "correct": false,
+      "escalatedCorrectly": true,
+      "lowConfidence": true,
+      "latencyMs": 0,
+      "wallMs": 0,
+      "confidence": 0,
+      "strategy": "failed",
+      "tokensIn": 0,
+      "tokensOut": 0,
+      "actualPrefix": "function process(x) { if (x) { if (x.valid) { if (x.size > 0) { return doWork(x); } else { return null; } } else { retur",
+      "expectedPrefix": "function process(x) { if (!x) return null; if (!x.valid) return null; if (x.size <= 0) return null; return doWork(x); }"
     }
   ],
   "llmResults": [
@@ -337,7 +478,7 @@
       "id": "var-to-const-1",
       "intent": "var-to-const",
       "correct": true,
-      "wallMs": 661,
+      "wallMs": 751,
       "tokensIn": 105,
       "tokensOut": 17,
       "costUsd": 0.0000173
@@ -346,7 +487,7 @@
       "id": "var-to-const-2",
       "intent": "var-to-const",
       "correct": true,
-      "wallMs": 479,
+      "wallMs": 1589,
       "tokensIn": 113,
       "tokensOut": 21,
       "costUsd": 0.000019699999999999998
@@ -355,7 +496,7 @@
       "id": "add-types-1",
       "intent": "add-types",
       "correct": true,
-      "wallMs": 660,
+      "wallMs": 1036,
       "tokensIn": 114,
       "tokensOut": 24,
       "costUsd": 0.000021000000000000002
@@ -364,7 +505,7 @@
       "id": "add-types-2",
       "intent": "add-types",
       "correct": true,
-      "wallMs": 571,
+      "wallMs": 611,
       "tokensIn": 130,
       "tokensOut": 35,
       "costUsd": 0.000027
@@ -373,7 +514,7 @@
       "id": "remove-console-1",
       "intent": "remove-console",
       "correct": true,
-      "wallMs": 464,
+      "wallMs": 485,
       "tokensIn": 103,
       "tokensOut": 13,
       "costUsd": 0.0000155
@@ -382,7 +523,7 @@
       "id": "remove-console-2",
       "intent": "remove-console",
       "correct": true,
-      "wallMs": 525,
+      "wallMs": 534,
       "tokensIn": 107,
       "tokensOut": 12,
       "costUsd": 0.0000155
@@ -391,7 +532,7 @@
       "id": "add-error-handling-1",
       "intent": "add-error-handling",
       "correct": true,
-      "wallMs": 604,
+      "wallMs": 570,
       "tokensIn": 113,
       "tokensOut": 27,
       "costUsd": 0.000022100000000000002
@@ -400,7 +541,7 @@
       "id": "add-error-handling-2",
       "intent": "add-error-handling",
       "correct": true,
-      "wallMs": 1551,
+      "wallMs": 590,
       "tokensIn": 121,
       "tokensOut": 31,
       "costUsd": 0.000024500000000000003
@@ -409,7 +550,7 @@
       "id": "async-await-1",
       "intent": "async-await",
       "correct": true,
-      "wallMs": 592,
+      "wallMs": 708,
       "tokensIn": 118,
       "tokensOut": 24,
       "costUsd": 0.000021400000000000002
@@ -418,7 +559,7 @@
       "id": "async-await-2",
       "intent": "async-await",
       "correct": true,
-      "wallMs": 738,
+      "wallMs": 515,
       "tokensIn": 110,
       "tokensOut": 22,
       "costUsd": 0.0000198
@@ -427,7 +568,7 @@
       "id": "add-logging-1",
       "intent": "add-logging",
       "correct": true,
-      "wallMs": 577,
+      "wallMs": 670,
       "tokensIn": 103,
       "tokensOut": 19,
       "costUsd": 0.0000179
@@ -436,7 +577,7 @@
       "id": "add-logging-2",
       "intent": "add-logging",
       "correct": true,
-      "wallMs": 768,
+      "wallMs": 562,
       "tokensIn": 115,
       "tokensOut": 26,
       "costUsd": 0.000021900000000000004
@@ -445,7 +586,7 @@
       "id": "adversarial-extract-function",
       "intent": "extract-function",
       "correct": false,
-      "wallMs": 1125,
+      "wallMs": 1119,
       "tokensIn": 184,
       "tokensOut": 141,
       "costUsd": 0.0000748,
@@ -456,7 +597,7 @@
       "id": "adversarial-type-narrowing",
       "intent": "type-narrowing",
       "correct": true,
-      "wallMs": 1306,
+      "wallMs": 749,
       "tokensIn": 150,
       "tokensOut": 58,
       "costUsd": 0.0000382
@@ -465,7 +606,7 @@
       "id": "adversarial-cross-method-rename",
       "intent": "rename-symbol",
       "correct": true,
-      "wallMs": 836,
+      "wallMs": 1005,
       "tokensIn": 171,
       "tokensOut": 81,
       "costUsd": 0.000049500000000000004
@@ -474,10 +615,97 @@
       "id": "adversarial-recursive-rewrite",
       "intent": "recursive-to-iterative",
       "correct": true,
-      "wallMs": 737,
+      "wallMs": 809,
       "tokensIn": 115,
       "tokensOut": 52,
       "costUsd": 0.0000323
+    },
+    {
+      "id": "var-to-let-1",
+      "intent": "var-to-let",
+      "correct": true,
+      "wallMs": 790,
+      "tokensIn": 135,
+      "tokensOut": 32,
+      "costUsd": 0.000026300000000000002
+    },
+    {
+      "id": "double-quote-to-single",
+      "intent": "string-quote-style",
+      "correct": true,
+      "wallMs": 476,
+      "tokensIn": 109,
+      "tokensOut": 19,
+      "costUsd": 0.000018500000000000002
+    },
+    {
+      "id": "add-readonly-prop",
+      "intent": "add-readonly",
+      "correct": true,
+      "wallMs": 1162,
+      "tokensIn": 104,
+      "tokensOut": 17,
+      "costUsd": 0.0000172
+    },
+    {
+      "id": "remove-debugger",
+      "intent": "remove-debug",
+      "correct": true,
+      "wallMs": 721,
+      "tokensIn": 99,
+      "tokensOut": 13,
+      "costUsd": 0.000015100000000000001
+    },
+    {
+      "id": "import-add-named",
+      "intent": "import-add",
+      "correct": true,
+      "wallMs": 1400,
+      "tokensIn": 103,
+      "tokensOut": 17,
+      "costUsd": 0.0000171
+    },
+    {
+      "id": "remove-trailing-semis",
+      "intent": "format-tweak",
+      "correct": true,
+      "wallMs": 627,
+      "tokensIn": 105,
+      "tokensOut": 17,
+      "costUsd": 0.0000173
+    },
+    {
+      "id": "adversarial-extract-class",
+      "intent": "extract-class",
+      "correct": false,
+      "wallMs": 1132,
+      "tokensIn": 160,
+      "tokensOut": 97,
+      "costUsd": 0.000054800000000000004,
+      "actualPrefix": "class AuditService { log(k: string, v: any) { console.log(k, v); } } class UserService { private db = realDb; private au",
+      "expectedPrefix": "class AuditService { log(k: string, v: any) { console.log(k, v); } } class UserService { saveUser(u: any) { db.put(u); t"
+    },
+    {
+      "id": "adversarial-callback-to-promise",
+      "intent": "callback-to-promise",
+      "correct": false,
+      "wallMs": 804,
+      "tokensIn": 145,
+      "tokensOut": 64,
+      "costUsd": 0.0000401,
+      "actualPrefix": "async function loadConfig(): Promise<Config> { try { const data = await fs.promises.readFile('./c.json'); return JSON.pa",
+      "expectedPrefix": "async function loadConfig() { try { const data = await fs.promises.readFile('./c.json'); return JSON.parse(data); } catc"
+    },
+    {
+      "id": "adversarial-deeply-nested-conditional",
+      "intent": "early-return-flatten",
+      "correct": false,
+      "wallMs": 774,
+      "tokensIn": 152,
+      "tokensOut": 73,
+      "costUsd": 0.0000444,
+      "actualPrefix": "function process(x) { if (!x) { return null; } if (!x.valid) { return null; } if (x.size <= 0) { return null; } return d",
+      "expectedPrefix": "function process(x) { if (!x) return null; if (!x.valid) return null; if (x.size <= 0) return null; return doWork(x); }"
     }
   ],
   "anthropicResults": {
@@ -485,26 +713,22 @@
       {
         "id": "var-to-const-1",
         "intent": "var-to-const",
-        "correct": true,
-        "wallMs": 949,
-        "tokensIn": 105,
-        "tokensOut": 20,
-        "costUsd": 0.0006150000000000001
+        "error": "fetch failed",
+        "correct": false,
+        "wallMs": 257
       },
       {
         "id": "var-to-const-2",
         "intent": "var-to-const",
-        "correct": true,
-        "wallMs": 795,
-        "tokensIn": 113,
-        "tokensOut": 24,
-        "costUsd": 0.000699
+        "error": "fetch failed",
+        "correct": false,
+        "wallMs": 258
       },
       {
         "id": "add-types-1",
         "intent": "add-types",
         "correct": true,
-        "wallMs": 800,
+        "wallMs": 1067,
         "tokensIn": 114,
         "tokensOut": 27,
         "costUsd": 0.000747
@@ -513,7 +737,7 @@
         "id": "add-types-2",
         "intent": "add-types",
         "correct": true,
-        "wallMs": 1745,
+        "wallMs": 1689,
         "tokensIn": 130,
         "tokensOut": 38,
         "costUsd": 0.0009599999999999999
@@ -522,7 +746,7 @@
         "id": "remove-console-1",
         "intent": "remove-console",
         "correct": true,
-        "wallMs": 1164,
+        "wallMs": 905,
         "tokensIn": 103,
         "tokensOut": 16,
         "costUsd": 0.000549
@@ -531,7 +755,7 @@
         "id": "remove-console-2",
         "intent": "remove-console",
         "correct": true,
-        "wallMs": 1042,
+        "wallMs": 1154,
         "tokensIn": 107,
         "tokensOut": 15,
         "costUsd": 0.000546
@@ -540,7 +764,7 @@
         "id": "add-error-handling-1",
         "intent": "add-error-handling",
         "correct": true,
-        "wallMs": 845,
+        "wallMs": 2995,
         "tokensIn": 113,
         "tokensOut": 30,
         "costUsd": 0.000789
@@ -549,7 +773,7 @@
         "id": "add-error-handling-2",
         "intent": "add-error-handling",
         "correct": true,
-        "wallMs": 1072,
+        "wallMs": 821,
         "tokensIn": 121,
         "tokensOut": 34,
         "costUsd": 0.0008730000000000001
@@ -558,7 +782,7 @@
         "id": "async-await-1",
         "intent": "async-await",
         "correct": true,
-        "wallMs": 949,
+        "wallMs": 896,
         "tokensIn": 118,
         "tokensOut": 27,
         "costUsd": 0.0007589999999999999
@@ -567,7 +791,7 @@
         "id": "async-await-2",
         "intent": "async-await",
         "correct": true,
-        "wallMs": 1329,
+        "wallMs": 1174,
         "tokensIn": 110,
         "tokensOut": 25,
         "costUsd": 0.000705
@@ -576,7 +800,7 @@
         "id": "add-logging-1",
         "intent": "add-logging",
         "correct": true,
-        "wallMs": 887,
+        "wallMs": 869,
         "tokensIn": 103,
         "tokensOut": 22,
         "costUsd": 0.000639
@@ -585,7 +809,7 @@
         "id": "add-logging-2",
         "intent": "add-logging",
         "correct": true,
-        "wallMs": 952,
+        "wallMs": 2055,
         "tokensIn": 115,
         "tokensOut": 29,
         "costUsd": 0.0007800000000000001
@@ -594,7 +818,7 @@
         "id": "adversarial-extract-function",
         "intent": "extract-function",
         "correct": true,
-        "wallMs": 1978,
+        "wallMs": 1832,
         "tokensIn": 184,
         "tokensOut": 142,
         "costUsd": 0.002682
@@ -603,7 +827,7 @@
         "id": "adversarial-type-narrowing",
         "intent": "type-narrowing",
         "correct": false,
-        "wallMs": 1379,
+        "wallMs": 1469,
         "tokensIn": 156,
         "tokensOut": 61,
         "costUsd": 0.0013830000000000001,
@@ -614,7 +838,7 @@
         "id": "adversarial-cross-method-rename",
         "intent": "rename-symbol",
         "correct": true,
-        "wallMs": 1425,
+        "wallMs": 1564,
         "tokensIn": 173,
         "tokensOut": 85,
         "costUsd": 0.001794
@@ -623,10 +847,95 @@
         "id": "adversarial-recursive-rewrite",
         "intent": "recursive-to-iterative",
         "correct": true,
-        "wallMs": 1218,
+        "wallMs": 1240,
         "tokensIn": 121,
         "tokensOut": 55,
         "costUsd": 0.001188
+      },
+      {
+        "id": "var-to-let-1",
+        "intent": "var-to-let",
+        "correct": true,
+        "wallMs": 860,
+        "tokensIn": 133,
+        "tokensOut": 34,
+        "costUsd": 0.0009090000000000001
+      },
+      {
+        "id": "double-quote-to-single",
+        "intent": "string-quote-style",
+        "correct": true,
+        "wallMs": 1221,
+        "tokensIn": 112,
+        "tokensOut": 24,
+        "costUsd": 0.000696
+      },
+      {
+        "id": "add-readonly-prop",
+        "intent": "add-readonly",
+        "correct": true,
+        "wallMs": 982,
+        "tokensIn": 104,
+        "tokensOut": 20,
+        "costUsd": 0.000612
+      },
+      {
+        "id": "remove-debugger",
+        "intent": "remove-debug",
+        "correct": true,
+        "wallMs": 1131,
+        "tokensIn": 100,
+        "tokensOut": 16,
+        "costUsd": 0.00054
+      },
+      {
+        "id": "import-add-named",
+        "intent": "import-add",
+        "correct": true,
+        "wallMs": 1139,
+        "tokensIn": 103,
+        "tokensOut": 20,
+        "costUsd": 0.000609
+      },
+      {
+        "id": "remove-trailing-semis",
+        "intent": "format-tweak",
+        "correct": true,
+        "wallMs": 1158,
+        "tokensIn": 106,
+        "tokensOut": 20,
+        "costUsd": 0.0006180000000000001
+      },
+      {
+        "id": "adversarial-extract-class",
+        "intent": "extract-class",
+        "correct": false,
+        "wallMs": 2399,
+        "tokensIn": 165,
+        "tokensOut": 110,
+        "costUsd": 0.002145,
+        "actualPrefix": "class AuditService { log(action: string, id: any): void { console.log(action, id); } } class UserService { private db = ",
+        "expectedPrefix": "class AuditService { log(k: string, v: any) { console.log(k, v); } } class UserService { saveUser(u: any) { db.put(u); t"
+      },
+      {
+        "id": "adversarial-callback-to-promise",
+        "intent": "callback-to-promise",
+        "correct": false,
+        "wallMs": 1623,
+        "tokensIn": 149,
+        "tokensOut": 67,
+        "costUsd": 0.001452,
+        "actualPrefix": "async function loadConfig() { try { const data = await fs.promises.readFile('./c.json', 'utf8'); return JSON.parse(data)",
+        "expectedPrefix": "async function loadConfig() { try { const data = await fs.promises.readFile('./c.json'); return JSON.parse(data); } catc"
+      },
+      {
+        "id": "adversarial-deeply-nested-conditional",
+        "intent": "early-return-flatten",
+        "correct": true,
+        "wallMs": 1523,
+        "tokensIn": 156,
+        "tokensOut": 58,
+        "costUsd": 0.001338
       }
     ],
     "claude-opus-4-7": [
@@ -634,7 +943,7 @@
         "id": "var-to-const-1",
         "intent": "var-to-const",
         "correct": true,
-        "wallMs": 1265,
+        "wallMs": 1347,
         "tokensIn": 147,
         "tokensOut": 24,
         "costUsd": 0.004005
@@ -643,7 +952,7 @@
         "id": "var-to-const-2",
         "intent": "var-to-const",
         "correct": true,
-        "wallMs": 1064,
+        "wallMs": 1252,
         "tokensIn": 159,
         "tokensOut": 30,
         "costUsd": 0.004635
@@ -652,7 +961,7 @@
         "id": "add-types-1",
         "intent": "add-types",
         "correct": true,
-        "wallMs": 1655,
+        "wallMs": 2566,
         "tokensIn": 156,
         "tokensOut": 31,
         "costUsd": 0.004665000000000001
@@ -661,7 +970,7 @@
         "id": "add-types-2",
         "intent": "add-types",
         "correct": true,
-        "wallMs": 2102,
+        "wallMs": 1278,
         "tokensIn": 176,
         "tokensOut": 44,
         "costUsd": 0.00594
@@ -670,7 +979,7 @@
         "id": "remove-console-1",
         "intent": "remove-console",
         "correct": true,
-        "wallMs": 1418,
+        "wallMs": 1042,
         "tokensIn": 150,
         "tokensOut": 22,
         "costUsd": 0.0039
@@ -679,7 +988,7 @@
         "id": "remove-console-2",
         "intent": "remove-console",
         "correct": true,
-        "wallMs": 1236,
+        "wallMs": 1406,
         "tokensIn": 153,
         "tokensOut": 20,
         "costUsd": 0.003795
@@ -688,7 +997,7 @@
         "id": "add-error-handling-1",
         "intent": "add-error-handling",
         "correct": true,
-        "wallMs": 1215,
+        "wallMs": 1158,
         "tokensIn": 162,
         "tokensOut": 38,
         "costUsd": 0.00528
@@ -697,7 +1006,7 @@
         "id": "add-error-handling-2",
         "intent": "add-error-handling",
         "correct": true,
-        "wallMs": 1266,
+        "wallMs": 2162,
         "tokensIn": 168,
         "tokensOut": 41,
         "costUsd": 0.005594999999999999
@@ -706,7 +1015,7 @@
         "id": "async-await-1",
         "intent": "async-await",
         "correct": true,
-        "wallMs": 1354,
+        "wallMs": 1300,
         "tokensIn": 165,
         "tokensOut": 34,
         "costUsd": 0.005025
@@ -715,7 +1024,7 @@
         "id": "async-await-2",
         "intent": "async-await",
         "correct": true,
-        "wallMs": 1066,
+        "wallMs": 2641,
         "tokensIn": 155,
         "tokensOut": 31,
         "costUsd": 0.00465
@@ -724,7 +1033,7 @@
         "id": "add-logging-1",
         "intent": "add-logging",
         "correct": true,
-        "wallMs": 1358,
+        "wallMs": 1161,
         "tokensIn": 148,
         "tokensOut": 28,
         "costUsd": 0.004319999999999999
@@ -733,7 +1042,7 @@
         "id": "add-logging-2",
         "intent": "add-logging",
         "correct": true,
-        "wallMs": 1483,
+        "wallMs": 1216,
         "tokensIn": 157,
         "tokensOut": 33,
         "costUsd": 0.00483
@@ -742,7 +1051,7 @@
         "id": "adversarial-extract-function",
         "intent": "extract-function",
         "correct": true,
-        "wallMs": 2575,
+        "wallMs": 2760,
         "tokensIn": 239,
         "tokensOut": 121,
         "costUsd": 0.01266
@@ -751,7 +1060,7 @@
         "id": "adversarial-type-narrowing",
         "intent": "type-narrowing",
         "correct": false,
-        "wallMs": 1844,
+        "wallMs": 1676,
         "tokensIn": 216,
         "tokensOut": 76,
         "costUsd": 0.00894,
@@ -762,7 +1071,7 @@
         "id": "adversarial-cross-method-rename",
         "intent": "rename-symbol",
         "correct": true,
-        "wallMs": 1997,
+        "wallMs": 2152,
         "tokensIn": 232,
         "tokensOut": 102,
         "costUsd": 0.01113
@@ -770,11 +1079,94 @@
       {
         "id": "adversarial-recursive-rewrite",
         "intent": "recursive-to-iterative",
-        "correct": true,
-        "wallMs": 1389,
+        "correct": false,
+        "wallMs": 1247,
         "tokensIn": 174,
-        "tokensOut": 64,
-        "costUsd": 0.00741
+        "tokensOut": 51,
+        "costUsd": 0.006435,
+        "actualPrefix": "function factorial(n) { let result = 1; for (let i = 2; i <= n; i++) result *= i; return result; }",
+        "expectedPrefix": "function factorial(n) { let result = 1; for (let i = 2; i <= n; i++) { result *= i; } return result; }"
+      },
+      {
+        "id": "var-to-let-1",
+        "intent": "var-to-let",
+        "correct": true,
+        "wallMs": 1408,
+        "tokensIn": 179,
+        "tokensOut": 40,
+        "costUsd": 0.005685
+      },
+      {
+        "id": "double-quote-to-single",
+        "intent": "string-quote-style",
+        "correct": true,
+        "wallMs": 1101,
+        "tokensIn": 157,
+        "tokensOut": 30,
+        "costUsd": 0.004605
+      },
+      {
+        "id": "add-readonly-prop",
+        "intent": "add-readonly",
+        "correct": true,
+        "wallMs": 1118,
+        "tokensIn": 150,
+        "tokensOut": 27,
+        "costUsd": 0.004274999999999999
+      },
+      {
+        "id": "remove-debugger",
+        "intent": "remove-debug",
+        "correct": true,
+        "wallMs": 1076,
+        "tokensIn": 147,
+        "tokensOut": 22,
+        "costUsd": 0.003855
+      },
+      {
+        "id": "import-add-named",
+        "intent": "import-add",
+        "correct": true,
+        "wallMs": 1535,
+        "tokensIn": 152,
+        "tokensOut": 28,
+        "costUsd": 0.00438
+      },
+      {
+        "id": "remove-trailing-semis",
+        "intent": "format-tweak",
+        "correct": true,
+        "wallMs": 1316,
+        "tokensIn": 149,
+        "tokensOut": 24,
+        "costUsd": 0.004035
+      },
+      {
+        "id": "adversarial-extract-class",
+        "intent": "extract-class",
+        "correct": true,
+        "wallMs": 1653,
+        "tokensIn": 220,
+        "tokensOut": 94,
+        "costUsd": 0.01035
+      },
+      {
+        "id": "adversarial-callback-to-promise",
+        "intent": "callback-to-promise",
+        "correct": true,
+        "wallMs": 1441,
+        "tokensIn": 213,
+        "tokensOut": 66,
+        "costUsd": 0.008145
+      },
+      {
+        "id": "adversarial-deeply-nested-conditional",
+        "intent": "early-return-flatten",
+        "correct": true,
+        "wallMs": 2081,
+        "tokensIn": 206,
+        "tokensOut": 58,
+        "costUsd": 0.0074399999999999996
       }
     ]
   }
