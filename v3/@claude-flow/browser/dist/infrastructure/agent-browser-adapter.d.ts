@@ -1,0 +1,134 @@
+/**
+ * @claude-flow/browser - Agent Browser Adapter
+ * Wraps agent-browser CLI for programmatic access
+ */
+import type { ActionResult, Snapshot, SnapshotOptions, OpenInput, ClickInput, FillInput, TypeInput, ScreenshotInput, WaitInput, EvalInput, GetInput, NetworkRouteInput } from '../domain/types.js';
+export interface AgentBrowserAdapterOptions {
+    session?: string;
+    timeout?: number;
+    headless?: boolean;
+    executablePath?: string;
+    proxy?: string;
+    viewport?: {
+        width: number;
+        height: number;
+    };
+    debug?: boolean;
+}
+export declare class AgentBrowserAdapter {
+    private session;
+    private timeout;
+    private headless;
+    private executablePath?;
+    private proxy?;
+    private viewport?;
+    private debug;
+    constructor(options?: AgentBrowserAdapterOptions);
+    private exec;
+    open(input: OpenInput): Promise<ActionResult>;
+    back(): Promise<ActionResult>;
+    forward(): Promise<ActionResult>;
+    reload(): Promise<ActionResult>;
+    close(): Promise<ActionResult>;
+    click(input: ClickInput): Promise<ActionResult>;
+    dblclick(target: string): Promise<ActionResult>;
+    fill(input: FillInput): Promise<ActionResult>;
+    type(input: TypeInput): Promise<ActionResult>;
+    press(key: string, delay?: number): Promise<ActionResult>;
+    hover(target: string): Promise<ActionResult>;
+    focus(target: string): Promise<ActionResult>;
+    select(target: string, value: string): Promise<ActionResult>;
+    check(target: string): Promise<ActionResult>;
+    uncheck(target: string): Promise<ActionResult>;
+    scroll(direction: 'up' | 'down' | 'left' | 'right', pixels?: number): Promise<ActionResult>;
+    scrollIntoView(target: string): Promise<ActionResult>;
+    drag(source: string, target: string): Promise<ActionResult>;
+    upload(target: string, files: string[]): Promise<ActionResult>;
+    get(input: GetInput): Promise<ActionResult>;
+    getText(target: string): Promise<ActionResult<string>>;
+    getHtml(target: string): Promise<ActionResult<string>>;
+    getValue(target: string): Promise<ActionResult<string>>;
+    getAttr(target: string, attribute: string): Promise<ActionResult<string>>;
+    getTitle(): Promise<ActionResult<string>>;
+    getUrl(): Promise<ActionResult<string>>;
+    getCount(selector: string): Promise<ActionResult<number>>;
+    getBox(target: string): Promise<ActionResult<{
+        x: number;
+        y: number;
+        width: number;
+        height: number;
+    }>>;
+    isVisible(target: string): Promise<ActionResult<boolean>>;
+    isEnabled(target: string): Promise<ActionResult<boolean>>;
+    isChecked(target: string): Promise<ActionResult<boolean>>;
+    snapshot(options?: SnapshotOptions): Promise<ActionResult<Snapshot>>;
+    screenshot(input?: ScreenshotInput): Promise<ActionResult<string>>;
+    pdf(path: string): Promise<ActionResult>;
+    wait(input: WaitInput): Promise<ActionResult>;
+    waitForSelector(selector: string, timeout?: number): Promise<ActionResult>;
+    waitForText(text: string): Promise<ActionResult>;
+    waitForUrl(pattern: string): Promise<ActionResult>;
+    waitForLoad(state: 'load' | 'domcontentloaded' | 'networkidle'): Promise<ActionResult>;
+    waitForFunction(fn: string): Promise<ActionResult>;
+    eval<T = unknown>(input: EvalInput): Promise<ActionResult<T>>;
+    mouseMove(x: number, y: number): Promise<ActionResult>;
+    mouseDown(button?: 'left' | 'right' | 'middle'): Promise<ActionResult>;
+    mouseUp(button?: 'left' | 'right' | 'middle'): Promise<ActionResult>;
+    mouseWheel(deltaY: number, deltaX?: number): Promise<ActionResult>;
+    setViewport(width: number, height: number): Promise<ActionResult>;
+    setDevice(device: string): Promise<ActionResult>;
+    setGeolocation(lat: number, lng: number): Promise<ActionResult>;
+    setOffline(enabled: boolean): Promise<ActionResult>;
+    setHeaders(headers: Record<string, string>): Promise<ActionResult>;
+    setCredentials(username: string, password: string): Promise<ActionResult>;
+    setMedia(scheme: 'dark' | 'light'): Promise<ActionResult>;
+    getCookies(): Promise<ActionResult>;
+    setCookie(name: string, value: string): Promise<ActionResult>;
+    clearCookies(): Promise<ActionResult>;
+    getLocalStorage(key?: string): Promise<ActionResult>;
+    setLocalStorage(key: string, value: string): Promise<ActionResult>;
+    clearLocalStorage(): Promise<ActionResult>;
+    getSessionStorage(key?: string): Promise<ActionResult>;
+    setSessionStorage(key: string, value: string): Promise<ActionResult>;
+    clearSessionStorage(): Promise<ActionResult>;
+    networkRoute(input: NetworkRouteInput): Promise<ActionResult>;
+    networkUnroute(urlPattern?: string): Promise<ActionResult>;
+    networkRequests(filter?: string): Promise<ActionResult>;
+    listTabs(): Promise<ActionResult>;
+    newTab(url?: string): Promise<ActionResult>;
+    switchTab(index: number): Promise<ActionResult>;
+    closeTab(index?: number): Promise<ActionResult>;
+    newWindow(): Promise<ActionResult>;
+    switchFrame(selector: string): Promise<ActionResult>;
+    switchToMainFrame(): Promise<ActionResult>;
+    dialogAccept(text?: string): Promise<ActionResult>;
+    dialogDismiss(): Promise<ActionResult>;
+    traceStart(path?: string): Promise<ActionResult>;
+    traceStop(path?: string): Promise<ActionResult>;
+    getConsole(): Promise<ActionResult>;
+    clearConsole(): Promise<ActionResult>;
+    getErrors(): Promise<ActionResult>;
+    clearErrors(): Promise<ActionResult>;
+    highlight(selector: string): Promise<ActionResult>;
+    saveState(path: string): Promise<ActionResult>;
+    loadState(path: string): Promise<ActionResult>;
+    findByRole(role: string, action: string, options?: {
+        name?: string;
+        exact?: boolean;
+    }): Promise<ActionResult>;
+    findByText(text: string, action: string): Promise<ActionResult>;
+    findByLabel(label: string, action: string, value?: string): Promise<ActionResult>;
+    findByPlaceholder(placeholder: string, action: string, value?: string): Promise<ActionResult>;
+    findByTestId(testId: string, action: string, value?: string): Promise<ActionResult>;
+    findFirst(selector: string, action: string, value?: string): Promise<ActionResult>;
+    findLast(selector: string, action: string, value?: string): Promise<ActionResult>;
+    findNth(n: number, selector: string, action: string, value?: string): Promise<ActionResult>;
+    listSessions(): Promise<ActionResult>;
+    getCurrentSession(): Promise<ActionResult>;
+    setSession(sessionId: string): void;
+    getSession(): string;
+    connect(port: number): Promise<ActionResult>;
+    static install(withDeps?: boolean): Promise<ActionResult>;
+}
+export default AgentBrowserAdapter;
+//# sourceMappingURL=agent-browser-adapter.d.ts.map
